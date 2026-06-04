@@ -40,6 +40,7 @@
     flex-direction: column;
     min-height: 100vh;
     min-height: 100svh;
+    background-color: #fff;
 }
 .about{
     margin: 200px 0px 200px 0px;
