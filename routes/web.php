@@ -32,7 +32,7 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::controller(UniversityController::class)->group( function (){
-    Route::get('/', 'students');
+    Route::get('/', 'index');
     Route::match(['get', 'post'], '/detalles-estudiante', 'studentspublicdetails');
     Route::post('/matriculacion', 'studentinscripcion');
     Route::match(['get', 'post'], '/generarpdf', 'generarprocess')->name('generarpdf');
