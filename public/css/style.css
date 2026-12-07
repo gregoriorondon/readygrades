@@ -1918,7 +1918,7 @@ strong, b { font-weight: bold; }
 em, i { font-style: italic; }
 
 table { border-collapse: collapse; border-spacing: 0; }
-img { border: 0; max-width: 100%; }
+.img_login { border: 0; max-width: 100%; }
 
 h1 {
   font-family: 'Gabriela', Tahoma, sans-serif;

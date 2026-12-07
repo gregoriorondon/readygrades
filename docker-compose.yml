@@ -1,22 +1,28 @@
 # Use root/example as user/password credentials
 services:
-  db:
-    image: mariadb
-    restart: always
-    user: "1000:1000"
-    environment:
-        MARIADB_ROOT_PASSWORD: ready.2026
-        MARIADB_DATABASE: readygrades
-        MARIADB_USER: laravel_user
-        MARIADB_PASSWORD: laravel_pass
-    ports:
-        - "3307:3306"
-    volumes:
-        - ./database/mysql-data:/var/lib/mysql
-    command: >
-        --innodb_buffer_pool_size=256M
-        --innodb_log_file_size=64M
-        --innodb_flush_log_at_trx_commit=2
-        --innodb_flush_method=O_DIRECT
-        --sync_binlog=0
+    db:
+        image: mariadb
+        restart: always
+        user: "1000:1000"
+        environment:
+            MARIADB_ROOT_PASSWORD: ready.2026
+            MARIADB_DATABASE: readygrades
+            MARIADB_USER: laravel_user
+            MARIADB_PASSWORD: laravel_pass
+        ports:
+            - "3307:3306"
+        volumes:
+            - ./database/mysql-data:/var/lib/mysql
+        command: >
+            --innodb_buffer_pool_size=256M
+            --innodb_log_file_size=64M
+            --innodb_flush_log_at_trx_commit=2
+            --innodb_flush_method=O_DIRECT
+            --sync_binlog=0
+    redis:
+        image: redis:8.12
+        restart: always
+        user: "1000:1000"
+        ports:
+            - "6379:6379"
 

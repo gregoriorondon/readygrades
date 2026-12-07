@@ -33,7 +33,8 @@ module.exports = {
         extend: {
             colors: {
             'ready': '#4272d8',
-            'footer': '#171a21'
+            'footer': '#171a21',
+            'readyhover': '#0F2167',
             },
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
